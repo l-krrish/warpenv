@@ -1,0 +1,9 @@
+env,backend,num_envs,steps,sps,gpu
+snake,warpenv-cuda/split,64,1000,8683307.96635919,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda/split,256,1000,29349780.82486483,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda/split,1024,1000,100017473.70370674,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda/split,4096,1000,331333468.47916955,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda/split,16384,1000,953846497.7615278,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda/split,65536,1000,1143392330.231336,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda/split,262144,1000,676923256.6397538,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda/split,1048576,1000,676074531.0834763,NVIDIA RTX PRO 6000 Blackwell Server Edition

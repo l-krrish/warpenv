@@ -1,0 +1,3 @@
+env,backend,num_envs,steps,sps,gpu
+cartpole,warpenv-cuda,1048576,1000,43136092890.09629,NVIDIA RTX PRO 6000 Blackwell Server Edition
+cartpole,warpenv-cuda,4194304,1000,15857544032.661362,NVIDIA RTX PRO 6000 Blackwell Server Edition

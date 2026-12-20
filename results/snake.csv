@@ -1,0 +1,17 @@
+env,backend,num_envs,steps,sps,gpu
+snake,warpenv-cuda,64,1000,3051345.7564580957,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cpu,64,1000,4588466.527577786,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda,256,1000,5508733.829424785,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cpu,256,1000,8168617.624723422,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda,1024,1000,12970353.759406902,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cpu,1024,1000,18161421.086434964,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda,4096,1000,51070272.56690275,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cpu,4096,1000,54442538.376711145,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda,16384,1000,195043927.1376848,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cpu,16384,1000,66367611.92549179,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda,65536,1000,276286096.1649353,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cpu,65536,305,44667036.83400941,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda,262144,1000,139297445.85248074,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cpu,262144,76,35665409.98146605,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cuda,1048576,1000,122241128.17404495,NVIDIA RTX PRO 6000 Blackwell Server Edition
+snake,warpenv-cpu,1048576,19,33760748.41166199,NVIDIA RTX PRO 6000 Blackwell Server Edition

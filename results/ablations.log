@@ -1,0 +1,219 @@
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 620.70.10
+
+===== 1. tests =====
+Sun 20 Dec 2026 12:48:53 PM EST
+................................................                         [100%]
+48 passed in 20.32s
+
+===== 2. CartPole sweep with CUDA graphs =====
+Sun 20 Dec 2026 12:49:32 PM EST
+warpenv  graphs     E=    256 seed=0          1.0s  steps=     360,448  sps=     347,876
+warpenv  graphs     E=    256 seed=1          0.4s  steps=     360,448  sps=     853,511
+warpenv  graphs     E=    256 seed=2          0.4s  steps=     352,256  sps=     835,277
+warpenv  graphs     E=    256 seed=3          0.4s  steps=     376,832  sps=     843,355
+warpenv  graphs     E=    256 seed=4          0.4s  steps=     352,256  sps=     819,906
+warpenv  graphs     E=  1,024 seed=0          0.5s  steps=   1,343,488  sps=   2,880,987
+warpenv  graphs     E=  1,024 seed=1          0.5s  steps=   1,540,096  sps=   2,941,038
+warpenv  graphs     E=  1,024 seed=2          0.4s  steps=   1,245,184  sps=   2,849,938
+warpenv  graphs     E=  1,024 seed=3          0.5s  steps=   1,605,632  sps=   2,964,203
+warpenv  graphs     E=  1,024 seed=4          0.6s  steps=   1,802,240  sps=   3,003,860
+warpenv  graphs     E=  4,096 seed=0          0.5s  steps=   5,111,808  sps=   9,783,418
+warpenv  graphs     E=  4,096 seed=1          0.5s  steps=   5,242,880  sps=   9,842,769
+warpenv  graphs     E=  4,096 seed=2          0.6s  steps=   5,636,096  sps=   9,921,318
+warpenv  graphs     E=  4,096 seed=3          0.6s  steps=   5,898,240  sps=  10,001,733
+warpenv  graphs     E=  4,096 seed=4          0.7s  steps=   7,077,888  sps=  10,207,797
+warpenv  graphs     E= 16,384 seed=0          1.1s  steps=  24,117,248  sps=  22,139,921
+warpenv  graphs     E= 16,384 seed=1          0.9s  steps=  19,398,656  sps=  22,164,319
+warpenv  graphs     E= 16,384 seed=2          1.1s  steps=  24,641,536  sps=  22,480,017
+warpenv  graphs     E= 16,384 seed=3          1.0s  steps=  23,592,960  sps=  22,476,649
+warpenv  graphs     E= 16,384 seed=4          1.0s  steps=  23,592,960  sps=  22,985,969
+warpenv  graphs     E= 65,536 seed=0          5.3s  steps= 130,023,424  sps=  24,383,008
+warpenv  graphs     E= 65,536 seed=1          3.2s  steps=  77,594,624  sps=  24,297,391
+warpenv  graphs     E= 65,536 seed=2          4.3s  steps= 104,857,600  sps=  24,369,298
+warpenv  graphs     E= 65,536 seed=3          4.1s  steps= 100,663,296  sps=  24,357,195
+warpenv  graphs     E= 65,536 seed=4          3.9s  steps=  94,371,840  sps=  24,351,253
+warpenv  graphs     E=262,144 seed=0         16.5s  steps= 419,430,400  sps=  25,417,541
+warpenv  graphs     E=262,144 seed=1         14.2s  steps= 360,710,144  sps=  25,422,027
+warpenv  graphs     E=262,144 seed=2         18.8s  steps= 478,150,656  sps=  25,438,121
+warpenv  graphs     E=262,144 seed=3         15.5s  steps= 394,264,576  sps=  25,431,350
+warpenv  graphs     E=262,144 seed=4         15.8s  steps= 402,653,184  sps=  25,435,791
+wrote results/solve_cartpole_graphs.csv
+wrote results/solve_graphs_vs_eager.png
+
+===== 3. more minibatches per big batch (graphs on) =====
+Sun 20 Dec 2026 12:51:32 PM EST
+warpenv  graphs_mb16 E= 16,384 seed=0          1.5s  steps=  11,534,336  sps=   7,569,136
+warpenv  graphs_mb16 E= 16,384 seed=1          0.8s  steps=  10,485,760  sps=  13,137,730
+warpenv  graphs_mb16 E= 16,384 seed=2          0.8s  steps=  10,485,760  sps=  13,131,538
+warpenv  graphs_mb16 E= 65,536 seed=0          1.8s  steps=  46,137,344  sps=  25,583,479
+warpenv  graphs_mb16 E= 65,536 seed=1          1.8s  steps=  46,137,344  sps=  25,112,964
+warpenv  graphs_mb16 E= 65,536 seed=2          1.6s  steps=  39,845,888  sps=  24,881,276
+warpenv  graphs_mb16 E=262,144 seed=0          7.5s  steps= 184,549,376  sps=  24,692,135
+warpenv  graphs_mb16 E=262,144 seed=1          6.8s  steps= 167,772,160  sps=  24,714,191
+warpenv  graphs_mb16 E=262,144 seed=2          6.8s  steps= 167,772,160  sps=  24,706,857
+wrote results/solve_cartpole_minibatches.csv
+warpenv  graphs_mb64 E= 16,384 seed=0          3.1s  steps=   9,437,184  sps=   3,089,555
+warpenv  graphs_mb64 E= 16,384 seed=1          2.1s  steps=   8,912,896  sps=   4,261,247
+warpenv  graphs_mb64 E= 16,384 seed=2          2.1s  steps=   8,912,896  sps=   4,307,965
+warpenv  graphs_mb64 E= 65,536 seed=0          2.7s  steps=  35,651,584  sps=  13,346,482
+warpenv  graphs_mb64 E= 65,536 seed=1          3.0s  steps=  35,651,584  sps=  11,944,789
+warpenv  graphs_mb64 E= 65,536 seed=2          2.9s  steps=  33,554,432  sps=  11,729,515
+warpenv  graphs_mb64 E=262,144 seed=0          5.6s  steps= 134,217,728  sps=  23,935,214
+warpenv  graphs_mb64 E=262,144 seed=1          5.6s  steps= 134,217,728  sps=  24,004,443
+warpenv  graphs_mb64 E=262,144 seed=2          5.6s  steps= 134,217,728  sps=  23,979,636
+wrote results/solve_cartpole_minibatches.csv
+wrote results/solve_minibatches.png
+
+===== 4. Snake throughput: fused vs split obs =====
+Sun 20 Dec 2026 12:52:42 PM EST
+env=snake gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition cpus=128 torch=2.16.0+cu132
+  warpenv-cuda/split  n=       64         8,683,308 steps/s
+  warpenv-cuda/split  n=      256        29,349,781 steps/s
+  warpenv-cuda/split  n=    1,024       100,017,474 steps/s
+  warpenv-cuda/split  n=    4,096       331,333,468 steps/s
+  warpenv-cuda/split  n=   16,384       953,846,498 steps/s
+  warpenv-cuda/split  n=   65,536     1,143,392,330 steps/s
+  warpenv-cuda/split  n=  262,144       676,923,257 steps/s
+  warpenv-cuda/split  n=1,048,576       676,074,531 steps/s
+wrote results/snake_split.csv
+wrote results/snake_obs_modes.png
+
+===== 5. Snake PPO training (10 min per run) =====
+Sun 20 Dec 2026 12:52:46 PM EST
+{
+  "env": "snake",
+  "backend": "warpenv",
+  "num_envs": 4096,
+  "num_steps": 32,
+  "seed": 0,
+  "cuda_graphs": true,
+  "num_minibatches": 4,
+  "update_epochs": 4,
+  "target_return": 10.0,
+  "solved": true,
+  "time_to_solve_s": 29.724094133009203,
+  "steps_to_solve": 8519680,
+  "iters": 1345,
+  "final_return": 57.1944847605225,
+  "wall_s": 601.5423859870061,
+  "env_steps": 176291840,
+  "sps": 293066.36424421147,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "total_t_policy": 0.0,
+  "total_t_env": 0.0,
+  "total_t_gae": 0.0,
+  "total_t_update": 518.0336363220215,
+  "total_t_rollout": 82.23325100708007,
+  "total_t_capture": 1.1412830810546875
+}
+{
+  "env": "snake",
+  "backend": "warpenv",
+  "num_envs": 16384,
+  "num_steps": 32,
+  "seed": 0,
+  "cuda_graphs": true,
+  "num_minibatches": 4,
+  "update_epochs": 4,
+  "target_return": 10.0,
+  "solved": true,
+  "time_to_solve_s": 140.11713289300678,
+  "steps_to_solve": 34078720,
+  "iters": 280,
+  "final_return": 47.61656441717791,
+  "wall_s": 601.5124827070103,
+  "env_steps": 146800640,
+  "sps": 244052.52462816282,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "total_t_policy": 0.0,
+  "total_t_env": 0.0,
+  "total_t_gae": 0.0,
+  "total_t_update": 514.8027772216797,
+  "total_t_rollout": 83.83818408203125,
+  "total_t_capture": 2.83833203125
+}
+wrote results/snake_curves.png
+
+===== 6. Nsight Systems (optional) =====
+Sun 20 Dec 2026 01:12:57 PM EST
+WARNING: The version of the system or its configuration does not allow enabling CPU profiling:
+- CPU IP/backtrace sampling will be disabled.
+- CPU context switch tracing will be disabled.
+Try the 'nsys status --environment' command to learn more.
+
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-k2lala/nsys-report-dbea.qdstrm'
+[1/1] [0%                          ] cartpole_warpenv_E4096.nsys-repProcessing events...
+[1/1] [0%                          ] cartpole_warpenv_E4096.nsys-rep[1/1] [1%                          ] cartpole_warpenv_E4096.nsys-rep[1/1] [2%                          ] cartpole_warpenv_E4096.nsys-rep[1/1] [5%                          ] cartpole_warpenv_E4096.nsys-rep[1/1] [8%                          ] cartpole_warpenv_E4096.nsys-rep[1/1] [11%                         ] cartpole_warpenv_E4096.nsys-rep[1/1] [13%                         ] cartpole_warpenv_E4096.nsys-rep[1/1] [=16%                        ] cartpole_warpenv_E4096.nsys-rep[1/1] [==19%                       ] cartpole_warpenv_E4096.nsys-rep[1/1] [==20%                       ] cartpole_warpenv_E4096.nsys-rep[1/1] [=====================89%    ] cartpole_warpenv_E4096.nsys-rep[1/1] [======================90%   ] cartpole_warpenv_E4096.nsys-rep[1/1] [======================91%   ] cartpole_warpenv_E4096.nsys-rep[1/1] [=======================96%  ] cartpole_warpenv_E4096.nsys-rep[1/1] [========================98% ] cartpole_warpenv_E4096.nsys-rep[1/1] [========================100%] cartpole_warpenv_E4096.nsys-rep[1/1] [========================100%] cartpole_warpenv_E4096.nsys-rep
+{
+  "env": "cartpole",
+  "backend": "warpenv",
+  "num_envs": 4096,
+  "num_steps": 32,
+  "seed": 0,
+  "cuda_graphs": false,
+  "num_minibatches": 4,
+  "update_epochs": 4,
+  "target_return": 475.0,
+  "solved": false,
+  "time_to_solve_s": null,
+  "steps_to_solve": null,
+  "iters": 12,
+  "final_return": 38.33999403519236,
+  "wall_s": 7.435362941003405,
+  "env_steps": 1572864,
+  "sps": 211538.29510140113,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "total_t_policy": 0.6323984453380108,
+  "total_t_env": 0.010749855987727642,
+  "total_t_gae": 0.11653088366985322,
+  "total_t_update": 1.1443113479614258,
+  "total_t_rollout": 0.0,
+  "total_t_capture": 0.0
+}
+Generated:
+	/users/k2lala/warpenv/results/profiles/cartpole_warpenv_E4096.nsys-rep
+wrote results/profiles/cartpole_warpenv_E4096.nsys-rep and results/profiles/cartpole_warpenv_E4096_nvtx_sum.csv (open the .nsys-rep in the Nsight Systems GUI)
+WARNING: The version of the system or its configuration does not allow enabling CPU profiling:
+- CPU IP/backtrace sampling will be disabled.
+- CPU context switch tracing will be disabled.
+Try the 'nsys status --environment' command to learn more.
+
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-k2lala/nsys-report-80d8.qdstrm'
+[1/1] [0%                          ] cartpole_gym_E4096.nsys-repProcessing events...
+[1/1] [0%                          ] cartpole_gym_E4096.nsys-rep[1/1] [1%                          ] cartpole_gym_E4096.nsys-rep[1/1] [2%                          ] cartpole_gym_E4096.nsys-rep[1/1] [5%                          ] cartpole_gym_E4096.nsys-rep[1/1] [8%                          ] cartpole_gym_E4096.nsys-rep[1/1] [10%                         ] cartpole_gym_E4096.nsys-rep[1/1] [13%                         ] cartpole_gym_E4096.nsys-rep[1/1] [=16%                        ] cartpole_gym_E4096.nsys-rep[1/1] [==19%                       ] cartpole_gym_E4096.nsys-rep[1/1] [==20%                       ] cartpole_gym_E4096.nsys-rep[1/1] [======================90%   ] cartpole_gym_E4096.nsys-rep[1/1] [======================91%   ] cartpole_gym_E4096.nsys-rep[1/1] [=======================96%  ] cartpole_gym_E4096.nsys-rep[1/1] [========================98% ] cartpole_gym_E4096.nsys-rep[1/1] [========================100%] cartpole_gym_E4096.nsys-rep[1/1] [========================100%] cartpole_gym_E4096.nsys-rep
+{
+  "env": "cartpole",
+  "backend": "gym",
+  "num_envs": 4096,
+  "num_steps": 32,
+  "seed": 0,
+  "cuda_graphs": false,
+  "num_minibatches": 4,
+  "update_epochs": 4,
+  "target_return": 475.0,
+  "solved": false,
+  "time_to_solve_s": null,
+  "steps_to_solve": null,
+  "iters": 12,
+  "final_return": 38.19761194029851,
+  "wall_s": 6.919292485996266,
+  "env_steps": 1572864,
+  "sps": 227315.72674276584,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "total_t_policy": 0.619391646951437,
+  "total_t_env": 0.17354976001381875,
+  "total_t_gae": 0.11993308520317078,
+  "total_t_update": 0.9950310363769531,
+  "total_t_rollout": 0.0,
+  "total_t_capture": 0.0
+}
+Generated:
+	/users/k2lala/warpenv/results/profiles/cartpole_gym_E4096.nsys-rep
+wrote results/profiles/cartpole_gym_E4096.nsys-rep and results/profiles/cartpole_gym_E4096_nvtx_sum.csv (open the .nsys-rep in the Nsight Systems GUI)
+
+===== done =====
+Sun 20 Dec 2026 01:13:20 PM EST

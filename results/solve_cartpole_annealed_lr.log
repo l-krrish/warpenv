@@ -1,0 +1,53 @@
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 620.70.10
+warpenv  E=    256 seed=0          3.6s  steps=     409,600  sps=     115,268
+warpenv  E=    256 seed=1          6.7s  steps=     909,312  sps=     136,366
+warpenv  E=    256 seed=2          2.4s  steps=     352,256  sps=     148,216
+warpenv  E=    256 seed=3          2.1s  steps=     294,912  sps=     143,063
+warpenv  E=    256 seed=4          2.8s  steps=     385,024  sps=     137,079
+warpenv  E=  1,024 seed=0          2.8s  steps=   1,540,096  sps=     541,733
+warpenv  E=  1,024 seed=1          2.5s  steps=   1,376,256  sps=     540,999
+warpenv  E=  1,024 seed=2          2.3s  steps=   1,245,184  sps=     541,042
+warpenv  E=  1,024 seed=3          3.3s  steps=   1,802,240  sps=     542,190
+warpenv  E=  1,024 seed=4          2.4s  steps=   1,310,720  sps=     543,198
+warpenv  E=  4,096 seed=0          2.2s  steps=   4,849,664  sps=   2,188,881
+warpenv  E=  4,096 seed=1          2.4s  steps=   5,505,024  sps=   2,291,270
+warpenv  E=  4,096 seed=2          1.8s  steps=   5,111,808  sps=   2,906,287
+warpenv  E=  4,096 seed=3          2.3s  steps=   6,684,672  sps=   2,893,864
+warpenv  E=  4,096 seed=4          3.7s  steps=   8,126,464  sps=   2,189,322
+warpenv  E= 16,384 seed=0          2.4s  steps=  20,447,232  sps=   8,576,577
+warpenv  E= 16,384 seed=1          2.1s  steps=  18,350,080  sps=   8,696,362
+warpenv  E= 16,384 seed=2          3.2s  steps=  27,787,264  sps=   8,700,183
+warpenv  E= 16,384 seed=3          2.4s  steps=  20,971,520  sps=   8,684,558
+warpenv  E= 16,384 seed=4          2.8s  steps=  24,641,536  sps=   8,708,329
+warpenv  E= 65,536 seed=0          5.6s  steps= 125,829,120  sps=  22,626,085
+warpenv  E= 65,536 seed=1          5.4s  steps= 121,634,816  sps=  22,642,714
+warpenv  E= 65,536 seed=2          4.5s  steps= 102,760,448  sps=  22,599,308
+warpenv  E= 65,536 seed=3          4.5s  steps= 102,760,448  sps=  22,624,346
+warpenv  E= 65,536 seed=4          4.4s  steps=  98,566,144  sps=  22,604,911
+warpenv  E=262,144 seed=0         19.3s  steps= 486,539,264  sps=  25,205,104
+warpenv  E=262,144 seed=1    not solved  steps= 494,927,872  sps=  25,448,004
+warpenv  E=262,144 seed=2    not solved  steps= 494,927,872  sps=  25,446,741
+warpenv  E=262,144 seed=3    not solved  steps= 494,927,872  sps=  25,444,525
+warpenv  E=262,144 seed=4    not solved  steps= 494,927,872  sps=  25,447,898
+gym      E=    256 seed=0          3.0s  steps=     368,640  sps=     122,084
+gym      E=    256 seed=1          1.9s  steps=     229,376  sps=     121,962
+gym      E=    256 seed=2          3.0s  steps=     360,448  sps=     121,925
+gym      E=    256 seed=3          3.1s  steps=     385,024  sps=     122,415
+gym      E=    256 seed=4          3.4s  steps=     417,792  sps=     122,223
+gym      E=  1,024 seed=0          2.4s  steps=   1,146,880  sps=     478,002
+gym      E=  1,024 seed=1          2.6s  steps=   1,245,184  sps=     476,994
+gym      E=  1,024 seed=2          3.0s  steps=   1,441,792  sps=     478,252
+gym      E=  1,024 seed=3          2.8s  steps=   1,310,720  sps=     466,040
+gym      E=  1,024 seed=4          1.9s  steps=   1,015,808  sps=     538,050
+gym      E=  4,096 seed=0          2.9s  steps=   5,373,952  sps=   1,882,194
+gym      E=  4,096 seed=1          2.6s  steps=   4,980,736  sps=   1,887,215
+gym      E=  4,096 seed=2          2.8s  steps=   5,636,096  sps=   1,977,832
+gym      E=  4,096 seed=3          2.9s  steps=   5,636,096  sps=   1,956,198
+gym      E=  4,096 seed=4          3.6s  steps=   6,946,816  sps=   1,926,424
+gym      E= 16,384 seed=0          3.5s  steps=  20,971,520  sps=   5,963,301
+gym      E= 16,384 seed=1          3.3s  steps=  19,922,944  sps=   6,009,517
+gym      E= 16,384 seed=2          3.0s  steps=  18,350,080  sps=   6,044,259
+gym      E= 16,384 seed=3          5.1s  steps=  29,884,416  sps=   5,847,739
+gym      E= 16,384 seed=4          6.3s  steps=  36,175,872  sps=   5,730,051
+wrote results/solve_cartpole.csv
+wrote results/solve_cartpole.png
