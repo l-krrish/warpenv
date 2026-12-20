@@ -1,0 +1,6 @@
+torch>=2.7
+gymnasium>=1.0
+numpy
+matplotlib
+pytest
+ninja
